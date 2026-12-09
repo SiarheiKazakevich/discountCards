@@ -3,7 +3,7 @@ const photos = {
   "lidl": 49,
   "maxima": 13,
   "iki": 1,
-  "kaufland": 3,
+  "kaufland": 4,
   "netto": 1,
   "billa": 1,
   "auchan": 1,
@@ -12,7 +12,8 @@ const photos = {
   "E.Leclerc": 1,
   "kik": 1,
   "tigros": 1,
-  "carrefour": 2
+  "carrefour": 2,
+  "penny": 1
 };
 const translations = {
   ru: {
