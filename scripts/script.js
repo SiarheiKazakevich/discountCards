@@ -15,7 +15,8 @@ const photos = {
   "kik": 1,
   "tigros": 1,
   "carrefour": 3,
-  "penny": 1
+  "penny": 1,
+  "autogrill": 1
 };
 const translations = {
   ru: {
