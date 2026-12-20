@@ -3,7 +3,7 @@ const photos = {
   "lidl": 49,
   "maxima": 13,
   "iki": 1,
-  "kaufland": 4,
+  "kaufland": 6,
   "netto": 1,
   "billa": 1,
   "auchan": 1,
