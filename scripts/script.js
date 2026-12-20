@@ -4,6 +4,7 @@ const photos = {
   "maxima": 13,
   "aldi": 1,
   "iki": 1,
+  "norfa": 1,
   "kaufland": 6,
   "netto": 1,
   "billa": 1,
