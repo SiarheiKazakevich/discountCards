@@ -12,7 +12,7 @@ const photos = {
   "E.Leclerc": 1,
   "kik": 1,
   "tigros": 1,
-  "carrefour": 2,
+  "carrefour": 3,
   "penny": 1
 };
 const translations = {
