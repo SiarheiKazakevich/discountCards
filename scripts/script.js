@@ -1,6 +1,6 @@
 const photos = {
   "biedronka": 23,
-  "lidl": 49,
+  "lidl": 63,
   "maxima": 14,
   "aldi": 1,
   "iki": 3,
